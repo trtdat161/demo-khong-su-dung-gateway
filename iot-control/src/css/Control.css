@@ -1,0 +1,100 @@
+:root {
+  background-color: rgb(222, 255, 255);
+}
+h1 {
+  color: aliceblue;
+  font-family: "Roboto", Courier, monospace;
+  font-size: 100px;
+  padding: 7px;
+}
+h1 button {
+  width: 100px;
+}
+.hello {
+  background-color: cadetblue;
+  text-align: center;
+}
+button#displayy {
+  background-color: #85ffbd;
+  padding: 5px;
+  margin: 10px 45px;
+}
+.sidebar {
+  position: fixed;
+  background-image: linear-gradient(45deg, #125dff 0%, #f8583b 100%);
+  width: 200px;
+  height: 100vh;
+  border-radius: 12px;
+}
+
+/* tắt side3 */
+.hidden {
+  display: none;
+}
+/* tắt side3 */
+
+.blink,
+.led-and-servo {
+  margin-top: 10px;
+}
+.servo,
+.blink,
+.led-and-servo {
+  display: block;
+  padding: 5px;
+  width: 130px;
+  margin-left: 33px;
+}
+.servo:hover,
+.blink:hover,
+.led-and-servo:hover {
+  background-color: aqua;
+}
+.parent-btn {
+  padding: 30px;
+  margin-left: -30px;
+}
+/* menu1 */
+.sv {
+  display: none;
+}
+.menu1 {
+  margin: auto;
+  text-align: center;
+  background-color: rgb(109, 109, 109);
+  width: 200px;
+  height: 50px;
+  padding: 30px;
+  box-shadow: 5px 5px 7px gray;
+  border-radius: 12px;
+  color: aliceblue;
+}
+input.control-servo {
+  margin: 6px;
+  width: 100px;
+  border-radius: 5px;
+  color: rgb(255, 91, 15);
+}
+/* ------------điều khiển led----------- */
+.led {
+  display: none;
+}
+.menu2 {
+  background-color: #085da3;
+  width: 200px;
+  text-align: center;
+  padding: 10px;
+  color: #fff;
+  border-radius: 12px;
+  box-shadow: 5px 5px 5px gray;
+  border: 2px solid gray;
+  margin: 0 auto;
+}
+.menu2 .btn1,
+.btn2 {
+  margin: 5px;
+}
+.menu2 .delay-led {
+  width: 70px;
+  margin: 5px;
+}
